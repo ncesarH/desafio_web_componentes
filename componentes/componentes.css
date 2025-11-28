@@ -1,0 +1,564 @@
+/*--------------------------Seccion general-------------------------------------------------------------------------*/
+
+body {
+    margin: 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+/*--------------------------Seccion encabezado-------------------------------------------------------------------------*/
+.boton_menu_encabezado {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 30px;
+}
+
+@media (min-width: 600px) {
+
+    .boton_menu_encabezado {
+
+        display: none;
+
+    }
+}
+
+.imagen_menu_encabezado {
+
+    width: 35px;
+    height: 35px;
+}
+
+.imagen_logo_encabezado {
+
+    width: 50px;
+    height: 50px;
+
+}
+
+.contenedor_logo {
+    background-color: white;
+}
+
+.encabezado {
+    width: 100%;
+    height: 114px;
+    display: flex;
+    background-color: #13171C;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 15px;
+}
+
+.ventana_encabezado {
+    position: absolute;
+    background-color: black;
+    width: 100%;
+    height: 838px;
+    top: 0px;
+    display: none;
+}
+
+.link_ventana {
+    text-decoration: none;
+    color: white;
+    font-family: "Poppins";
+    font-weight: 500;
+    line-height: 96px;
+    letter-spacing: 0%;
+    font-size: 42px;
+
+}
+
+.contenedor_links_encabezado_ventana {
+
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 150px;
+
+}
+
+.boton_cerrar_ventana_encabezado {
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    border: none;
+    width: 40px;
+    height: 40px;
+    position: relative;
+    left: 90%;
+}
+
+.link_menu_encabezado {
+
+    text-decoration: none;
+    color: white;
+    font-family: "Poppins";
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-size: 12px;
+
+}
+
+.contenedor_menu_encabezado {
+
+
+    display: none;
+}
+
+
+@media (min-width: 600px) {
+
+    .contenedor_menu_encabezado {
+
+        width: 280px;
+        height: 47px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-right: 35px;
+
+    }
+}
+
+/*--------------------------Seccion servicios-------------------------------------------------------------------------*/
+
+.titulo_blanco_servicios {
+
+    color: white;
+}
+
+.titulo_verde_servicios {
+
+    color: #00ADB5;
+}
+
+.imagen_tarjeta_servicios {
+
+    width: 300px;
+    height: 170px;
+}
+
+
+.titulo_servicios {
+
+    text-align: center;
+    margin-bottom: 80px;
+    margin-top: 80px;
+    font-family: "Poppins";
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-size: 42px;
+
+}
+
+
+
+.titulo_tarjeta_servicios {
+
+    color: white;
+    font-family: "Poppins";
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-size: 33px;
+    text-align: center;
+
+
+}
+
+.parrafo_tarjeta_servicios {
+
+    color: white;
+    font-family: "Poppins";
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-size: 16px;
+
+}
+
+.tarjeta_servicios {
+
+    width: 324px;
+    height: 525px;
+    background-color: rgba(150, 150, 150, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    margin: 25px auto;
+    border-radius: 10px;
+
+}
+
+@media (min-width:  1200px) {
+
+    .tarjeta_servicios {
+
+    width: 360px;
+    height: 523px;
+
+    }
+}
+
+.servicios_master {
+
+    background-color: #141715;
+    background-image: 
+    
+    linear-gradient(rgba(0, 0, 0, 0.7),
+    rgba(0, 0, 0, 0.7)),
+    url("https://images.ctfassets.net/avoq84st3kal/39aUqX1mzswu0Oq8hkUjzD/399aef048c96436e1378ab032dd52509/imagen_fondo.png");
+    background-repeat: repeat;
+    background-size: auto;
+    width: 100%;
+    height: 1903px;
+
+}
+
+@media (min-width:  1200px) {
+
+    .servicios_master {
+
+    height: 942px;
+
+    }
+}
+
+@media (min-width:  1200px) {
+
+    .contenedor_tarjeta_servicios {
+
+    width: 1169px;
+    height: 523px;
+    display: flex;
+    margin: 0 auto;
+
+    }
+}
+
+/*--------------------------Seccion de contacto-------------------------------------------------------------------*/
+
+.contacto {
+    width: 100%;
+    background-color: #13171C;
+}
+
+@media (min-width: 1100px) {
+
+    .contacto {
+
+        height: 1024px;
+    }
+}
+
+.titulo_contacto {
+
+    color: #FFFFFF;
+    font-family: "Poppins";
+    font-weight: 700;
+    line-height: 80px;
+    letter-spacing: 0%;
+    font-size: 42px;
+    margin: 0;
+    margin-top: 40px;
+    text-align: center;
+
+}
+
+@media (min-width: 1100px) {
+
+    .titulo_contacto {
+        margin: 0;
+        margin-right: 140px;
+    }
+}
+
+.formulario_contacto {
+
+    width: 313px;
+    height: 649px;
+    margin: 30px auto 120px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+@media (min-width: 1100px) {
+
+    .formulario_contacto {
+        width: 600px;
+        height: 516px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr;
+    }
+}
+
+.etiqueta_formulario_contacto {
+
+    margin: 0;
+    color: #EEEEEE;
+    font-family: "Poppins";
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-size: 18px;
+
+}
+
+.entrada_nombre_contacto,
+.entrada_correo_contacto {
+
+    width: 313px;
+    height: 59px;
+    background-color: #393E4680;
+    border-radius: 10px;
+    box-sizing: border-box;
+    color: white;
+    font-size: 15px;
+}
+
+@media (min-width: 1100px) {
+
+    .entrada_nombre_contacto {
+
+        width: 288px;
+        height: 59px;
+
+    }
+}
+
+@media (min-width: 1100px) {
+
+    .entrada_correo_contacto {
+
+        width: 288px;
+        height: 59px;
+
+    }
+}
+
+@media (min-width: 1100px) {
+
+    .etiqueta_nombre_contacto {
+
+        grid-row: 1;
+        grid-column: 1;
+
+    }
+}
+
+@media (min-width: 1100px) {
+
+    .etiqueta_email_contacto {
+
+        grid-row: 1;
+        grid-column: 2;
+
+    }
+}
+
+.entrada_mensaje_contacto {
+
+    width: 313px;
+    height: 317px;
+    background-color: #393E4680;
+    border-radius: 10px;
+    box-sizing: border-box;
+    color: white;
+    font-size: 20px;
+}
+
+@media (min-width: 1100px) {
+
+    .entrada_mensaje_contacto {
+
+        width: 600px;
+        height: 280px;
+
+    }
+}
+
+@media (min-width: 1100px) {
+
+    .etiqueta_mensaje_contacto {
+
+        grid-row: 2;
+        grid-column: 1 / span 2;
+
+    }
+}
+
+
+input::placeholder {
+
+    color: #EEEEEE80;
+    font-family: "Poppins";
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-size: 18px;
+
+
+}
+
+.boton_formulario_contacto {
+
+    width: 313px;
+    height: 55px;
+    background-color: #00ADB5;
+    color: black;
+    border-radius: 20px;
+}
+
+@media (min-width: 1100px) {
+
+    .boton_formulario_contacto {
+
+        width: 231px;
+    }
+}
+
+@media (min-width: 1100px) {
+
+    .contenedor_boton_formulario_contacto {
+        grid-row: 3;
+        grid-column: 1;
+        margin-top: 15px;
+    }
+}
+
+.imagen_boton_formulario_contacto {
+
+    width: 24px;
+    height: 24px;
+}
+
+
+@media (min-width: 1100px) {
+
+    .contenedor_titulo_formulario_contacto {
+
+        width: 1000px;
+        height: 516px;
+        display: flex;
+        margin: 258px auto;
+        justify-content: space-between;
+
+    }
+}
+
+/*--------------------------Seccion de pie de pagina-------------------------------------------------------------------*/
+
+.footer_master {
+
+    width: 100%;
+    height: 534px;
+    background-color: #0F1113;
+}
+
+@media (min-width: 900px) {
+
+    .footer {
+
+        
+        height: 450px;
+
+    }
+}
+
+.imagen_footer {
+
+    width: 100px;
+    height: 100px;
+    display: block;
+    margin: 40px auto;
+
+}
+
+.imagen_link_footer {
+
+    width: 24px;
+    height: 24px;
+
+}
+
+.link_footer {
+    text-decoration: none;
+    color: white;
+    font-family: "Poppins";
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-size: 18px;
+
+}
+
+.contenedor_links_footer {
+
+    width: 139px;
+    height: 141px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+}
+
+@media (min-width: 900px) {
+
+    .contenedor_links_footer {
+
+        width: 477px;
+        height: 47px;
+        display: flex;
+        flex-direction: row;
+
+    }
+}
+
+.imagen_redes_footer {
+
+    width: 48px;
+    height: 48px;
+}
+
+.contenedor_redessociales_footer {
+
+    width: 192px;
+    height: 48px;
+    display: flex;
+    justify-content: space-between;
+    margin: 30px auto;
+}
+
+.info_footer {
+
+    color: white;
+    font-family: "Poppins";
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.link_info_footer {
+
+    text-decoration: none;
+    color: white;
+    font-family: "Poppins";
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-size: 18px;
+}

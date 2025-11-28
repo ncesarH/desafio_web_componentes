@@ -1,0 +1,211 @@
+/*--------------------------Seccion general-------------------------------------------------------------------------*/
+body {
+    margin: 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+/*--------------------------Seccion portada de portafolio-------------------------------------------------------------------------*/
+.portada {
+
+    background-color: #13171C;
+    width: 100%;
+    height: 627px;
+}
+
+@media (min-width: 900px) {
+
+    .portada {
+
+        height: 910px;
+
+    }
+}
+
+.titulo_portada {
+
+    font-family: "Poppins";
+    font-weight: 700;
+    line-height: 75px;
+    letter-spacing: 0%;
+    font-size: 60px;
+    margin: 0;
+    text-align: center;
+    margin-top: 100px;
+
+}
+
+@media (min-width: 900px) {
+
+    .titulo_portada {
+
+        font-size: 96px;
+        line-height: 96px;
+        text-align: start;
+
+    }
+}
+
+.palabra1_titulo_portada {
+
+    color: white;
+    display: block;
+}
+
+.palabra2_titulo_portada {
+
+    color: #00ADB5;
+    display: block;
+}
+
+.imagen_portada {
+
+    width: 219px;
+    height: 211px;
+    display: block;
+    margin: 30px auto;
+}
+
+@media (min-width: 900px) {
+
+    .imagen_portada {
+
+        width: 292px;
+        height: 281px;
+        display: inline;
+
+    }
+}
+
+@media (min-width: 900px) {
+
+    .contenedor_portada {
+
+        width: 920px;
+        height: 281px;
+        display: flex;
+        margin: 258px auto;
+        justify-content: space-between;
+
+    }
+}
+
+/*--------------------------Seccion servicios-------------------------------------------------------------------------*/
+
+.titulo_blanco_portafolio {
+
+    color: white;
+}
+
+.titulo_verde_portafolio {
+
+    color: #00ADB5;
+}
+
+.imagen_tarjeta_portafolio {
+
+    width: 300px;
+    height: 170px;
+}
+
+
+.titulo_portafolio {
+
+    text-align: center;
+    margin-bottom: 80px;
+    margin-top: 80px;
+    font-family: "Poppins";
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-size: 42px;
+
+}
+
+
+
+.titulo_tarjeta_portafolio {
+
+    color: white;
+    font-family: "Poppins";
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-size: 33px;
+    text-align: center;
+
+
+}
+
+.parrafo_tarjeta_portafolio {
+
+    color: white;
+    font-family: "Poppins";
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-size: 16px;
+
+}
+
+.tarjeta_portafolio {
+
+    width: 324px;
+    height: 525px;
+    background-color: rgba(150, 150, 150, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    margin: 25px auto;
+    border-radius: 10px;
+
+}
+
+@media (min-width:  1200px) {
+
+    .tarjeta_portafolio {
+
+    width: 360px;
+    height: 523px;
+
+    }
+}
+
+.portafolio_master {
+
+    background-color: #141715;
+    background-image: 
+    
+    linear-gradient(rgba(0, 0, 0, 0.7),
+    rgba(0, 0, 0, 0.7)),
+    url("https://images.ctfassets.net/avoq84st3kal/39aUqX1mzswu0Oq8hkUjzD/399aef048c96436e1378ab032dd52509/imagen_fondo.png");
+    background-repeat: repeat;
+    background-size: auto;
+    width: 100%;
+    height: 1903px;
+
+}
+
+@media (min-width:  1200px) {
+
+    .portafolio_master {
+
+    height: 942px;
+
+    }
+}
+
+@media (min-width:  1200px) {
+
+    .contenedor_tarjeta_portafolio {
+
+    width: 1169px;
+    height: 523px;
+    display: flex;
+    margin: 0 auto;
+
+    }
+}
+

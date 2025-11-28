@@ -1,0 +1,92 @@
+/*--------------------------Seccion general-------------------------------------------------------------------------*/
+body {
+    margin: 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+/*--------------------------Seccion portada de servicios-------------------------------------------------------------------------*/
+.portada {
+
+    background-color: #13171C;
+    width: 100%;
+    height: 627px;
+}
+
+@media (min-width: 900px) {
+
+    .portada {
+
+        height: 910px;
+
+    }
+}
+
+.titulo_portada {
+
+    font-family: "Poppins";
+    font-weight: 700;
+    line-height: 75px;
+    letter-spacing: 0%;
+    font-size: 60px;
+    margin: 0;
+    text-align: center;
+    margin-top: 100px;
+
+}
+
+@media (min-width: 900px) {
+
+    .titulo_portada {
+
+        font-size: 96px;
+        line-height: 96px;
+        text-align: start;
+
+    }
+}
+
+.palabra1_titulo_portada {
+
+    color: white;
+    display: block;
+}
+
+.palabra2_titulo_portada {
+
+    color: #00ADB5;
+    display: block;
+}
+
+.imagen_portada {
+
+    width: 219px;
+    height: 211px;
+    display: block;
+    margin: 30px auto;
+}
+
+@media (min-width: 900px) {
+
+    .imagen_portada {
+
+        width: 292px;
+        height: 281px;
+        display: inline;
+
+    }
+}
+
+@media (min-width: 900px) {
+
+    .contenedor_portada {
+
+        width: 920px;
+        height: 281px;
+        display: flex;
+        margin: 258px auto;
+        justify-content: space-between;
+
+    }
+}
